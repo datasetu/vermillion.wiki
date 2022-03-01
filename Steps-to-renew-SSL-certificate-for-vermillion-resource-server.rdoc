@@ -1,4 +1,4 @@
-Steps:
+Steps on digital ocean terminal:
 
 1) cd /etc/letsencrypt/live 
 
