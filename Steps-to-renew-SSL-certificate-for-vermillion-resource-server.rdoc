@@ -5,7 +5,7 @@ Steps:
 2) rm -r vermillion.datasetu.org 
 
 3) certbot certonly --standalone --non-interactive --agree-tos -m email-Id -d vermillion.datasetu.org
-   Description - The certbot generates LETSENCRYPT SSL certificates for the associated email-Id and domain for a period of three months.
+   Description - The certbot generates LETSENCRYPT SSL certificates for the associated email-Id and domain for a period of three months, after which certificate will expire.
 
 4) cd vermillion.datasetu.org/
 
