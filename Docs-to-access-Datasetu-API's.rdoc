@@ -1,8 +1,8 @@
 1) Datasetu overview - 
    Link - https://docs.google.com/presentation/d/1HtHlQkyrRrPi0kTdY-R1vtwsPXy6HaS3DtHtoDi-iHU/edit#slide=id.p
 
-1) Vermillion API's - 
+2) Vermillion API's - 
    Link - https://vermillion.datasetu.org/
 
-2) Datasetu auth server -
+3) Datasetu auth server -
    Link - https://datasetu.github.io/auth/
