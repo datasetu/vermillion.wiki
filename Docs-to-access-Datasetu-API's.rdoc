@@ -6,3 +6,6 @@
 
 3) Datasetu auth server -
    Link - https://datasetu.github.io/auth/
+
+4) Datasetu Catalog -
+   Link - https://datasetu.org/apis.html
