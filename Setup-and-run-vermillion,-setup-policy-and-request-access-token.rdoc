@@ -26,7 +26,7 @@ Steps to request access token by data consumer.
    a) cd datasetu-ca/consumer
    b) ./request_token
 
-Now, a data consumer/provider can make use of the access token to access/publish datasets respectively.
+Now, a data consumer/provider can make use of the access token to access/publish datasets respectively using various vermillion API's.
 
 Note: In real world, discover the resource-Id's required from datasetu.org(catalogue of datasets). These resource-Id's need to be sent as body in both set_policy and request_token. For local machine purpose, you can create dummy resource-id's as per your choice which follows below typical standard structure.
 
